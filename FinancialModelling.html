@@ -2,182 +2,231 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <!-- Mobile responsiveness -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Page Title -->
   <title>Financial Modelling | CA Ronak Dagliya</title>
-
-  <!-- Meta Description -->
   <meta name="description" content="Financial modelling services by Chartered Accountant Ronak Dagliya including forecasting, financial planning, investment analysis and strategic decision support for businesses.">
-
-  <!-- Author -->
   <meta name="author" content="Ronak Dagliya">
-
-  <!-- Search Engine Indexing -->
   <meta name="robots" content="index, follow">
 
-  <!-- Open Graph (social preview) -->
   <meta property="og:title" content="CA Ronak Dagliya | Chartered Accountant">
-<meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:image" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
 
-<meta property="og:image" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Page Styles -->
-  <link rel="stylesheet" href="BusinessDashboard.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="brand">
-    <a href="index.html"><img src="logo.png" alt="Logo"></a>
-  </div>
-<ul class="nav-list" id="navMenu">
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <a href="index.html" aria-label="CA Ronak Dagliya Home">
+          <img src="logo.png" alt="RD - Partner in Your Growth">
+          <span class="brand-meta">
+            <span class="brand-name">CA Ronak Dagliya</span>
+            <span class="brand-sub">Chartered Accountant</span>
+          </span>
+        </a>
+      </div>
 
+      <ul class="nav-list" id="navMenu">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item dropdown active">
+          <a href="expertise.html" class="expertise-link">Expertise</a>
+          <button type="button" class="arrow expertise-toggle" aria-label="Toggle Expertise menu" aria-expanded="false">▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li class="active"><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+        <li class="nav-item nav-cta-item">
+          <a href="contact.html" class="nav-cta">Book Consultation</a>
+        </li>
+      </ul>
 
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </nav>
 
-<li class="nav-item"><a href="index.html">Home</a></li>
-<li class="nav-item"><a href="about.html">About</a></li>
+  <main>
 
-<li class="nav-item dropdown">
-<a href="expertise.html" class="expertise-link">
-        Expertise
-      </a>
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="expertise.html">Expertise</a>
+          <span class="sep">/</span>
+          <span class="current">Financial Modelling</span>
+        </nav>
+        <div class="page-hero-inner">
+          <span class="eyebrow">Practice Area 02</span>
+          <h1>Financial Modelling</h1>
+          <p class="service-hero-sub">Make smarter, data-driven decisions with clarity and confidence.</p>
+        </div>
+      </div>
+    </section>
 
-      <span class="arrow expertise-toggle">▾</span>
+    <!-- CONTENT -->
+    <section class="service-body">
+      <div class="container">
 
+        <div class="service-intro reveal">
+          <p>
+            Our financial modelling services help businesses <strong>forecast, evaluate opportunities, and plan with confidence</strong>. Whether preparing for a tender, assessing project profitability, or planning long-term growth, we build <strong>robust financial models tailored to your business goals</strong>.
+          </p>
+        </div>
 
-<ul class="dropdown-menu">
-<li><a href="BusinessDashboard.html">Business Dashboards</a></li>
-<li class="active"><a href="FinancialModelling.html">Financial Modelling</a></li>
-<li><a href="BusinessParterning.html">Business Partnering</a></li>
-<li><a href="BPO.html">Business Process Outsourcing</a></li>
-<li><a href="Project.html">Project Management</a></li>
-</ul>
+        <h2 class="section-heading reveal">Where financial models create decisive value</h2>
 
-</li>
+        <div class="kpi-grid">
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="modelling1.jpg" alt="Financial Forecasting">
+              <h3 class="kpi-item-title">Financial Forecasting</h3>
+            </div>
+            <p class="kpi-item-desc">Forecast revenues, operating costs, cash flows, and profitability across rolling horizons for informed leadership decisions.</p>
+          </div>
 
-<li class="nav-item"><a href="contact.html">Contact</a></li>
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="modelling2.jpg" alt="Tender Costing &amp; Bid Support">
+              <h3 class="kpi-item-title">Tender Costing &amp; Bid Support</h3>
+            </div>
+            <p class="kpi-item-desc">Estimate tender costs, target margins, and contingency risks accurately to submit competitive yet profitable bids.</p>
+          </div>
 
-</ul>
-<div class="menu-toggle">☰</div>
-</nav>
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="modelling3.png" alt="Project Profitability Analysis" loading="lazy">
+              <h3 class="kpi-item-title">Project Profitability Analysis</h3>
+            </div>
+            <p class="kpi-item-desc">Assess project viability by analysing cost structures, break-even thresholds, sensitivities, and long-term IRR returns.</p>
+          </div>
 
-<!-- MAIN -->
-<main class="container">
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="modelling4.png" alt="Scenario &amp; Sensitivity Analysis" loading="lazy">
+              <h3 class="kpi-item-title">Scenario &amp; Sensitivity Analysis</h3>
+            </div>
+            <p class="kpi-item-desc">Test how pricing, demand shifts, inflation, and financing impact outcomes across best-, worst-, and base-case scenarios.</p>
+          </div>
 
-<section class="service-hero">
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="modelling5.png" alt="Strategic &amp; Long Term Planning Models" loading="lazy">
+              <h3 class="kpi-item-title">Strategic &amp; Long-Term Planning</h3>
+            </div>
+            <p class="kpi-item-desc">Dynamic three-statement and capital allocation models supporting expansion, funding, and long-horizon strategy.</p>
+          </div>
+        </div>
 
-<h1>Financial Modelling </h1>
-<h2>Make smarter, data driven decisions with clarity and confidence</h2>
+        <div class="outcomes-box reveal">
+          <h2 class="section-heading">Our ultimate goal for your business</h2>
+          <ul class="outcomes-list">
+            <li>Better, faster executive decision-making</li>
+            <li>Improved project and unit profitability assessment</li>
+            <li>Optimized capital and resource allocation</li>
+            <li>Reduced financial and execution risks</li>
+            <li>Stronger long-term strategic planning</li>
+          </ul>
+          <p class="service-closing" style="margin-top: 0;">
+            If you want to understand your numbers better, explore different scenarios with confidence, or plan your next big move, we&rsquo;re here to help. Our financial models are built to give you clarity, accuracy, and insights you can actually use &mdash; turning assumptions and data into a roadmap you can trust.
+          </p>
+        </div>
 
-</section>
+        <!-- RELATED SERVICES -->
+        <div class="related-services reveal">
+          <h3>Explore Other Practice Areas</h3>
+          <div class="related-pills">
+            <a href="BusinessDashboard.html" class="related-pill">Business Dashboards <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="BusinessParterning.html" class="related-pill">Business Partnering <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="BPO.html" class="related-pill">Business Process Outsourcing <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="Project.html" class="related-pill">Project Management <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
 
+      </div>
+    </section>
 
-<section class="service-content">
+    <!-- CTA BANNER -->
+    <section class="cta-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-copy">
+            <h2>Ready to Make Clearer Financial Decisions?</h2>
+            <p>Let&rsquo;s build a tailored financial model for your upcoming tender, expansion, or strategic plan.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-gold">Reach Out Today</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<p>
-Our financial modelling services help businesses <b>forecast, evaluate opportunities, and plan with confidence</b>. Whether preparing for a tender, assessing project profitability, or planning long-term growth, we build <b>robust financial models tailored to your business goals</b>.
-</p>
+  </main>
 
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CA Ronak Dagliya</h3>
+          <p>Partner in your business growth. Chartered Accountant &amp; MBA (IIM Udaipur) delivering financial clarity, digital BI transformation, and strategic advisory.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="expertise.html">Expertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:ronak.dagliya@gmail.com">ronak.dagliya@gmail.com</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=919726462787" target="_blank" rel="noopener">WhatsApp: +91 97264 62787</a></li>
+            <li><span>Udaipur, Rajasthan</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ronak Dagliya | Chartered Accountants</p>
+        <p>Udaipur, Rajasthan, India</p>
+      </div>
+    </div>
+  </footer>
 
-
-<h3 class="section-heading">Where we need financial models?</h3>
-
-
-
-<div class="kpi-grid">
-
-<div class="kpi-item" data-tooltip="Forecast revenues, costs, cash flows, and profitability for informed decisions.">
-<img src="modelling1.jpg">
-<span>Financial Forecasting </span>
-</div>
-
-<div class="kpi-item" data-tooltip="Estimate tender costs, margins, and risks accurately to submit competitive yet profitable bids.">
-<img src="modelling2.jpg">
-<span>Tender Costing & Bid Support </span>
-</div>
-
-<div class="kpi-item" data-tooltip="Assess project viability by analysing cost structures, break-even points, sensitivities, and long-term returns.">
-<img src="modelling3.png">
-<span>Project Profitability Analysis </span>
-</div>
-
-<div class="kpi-item" data-tooltip="Analyse how pricing, demand, inflation, and financing affect outcomes through best-, worst-, and expected-case scenarios.">
-<img src="modelling4.png">
-<span>Scenario & Sensitivity Analysis </span>
-</div>
-
-<div class="kpi-item" data-tooltip="Financial modelling for strategic growth and investment decisions.">
-<img src="modelling5.png">
-<span>Strategic & Long Term Planning Models </span>
-</div>
-
-</div>
-
-<h3 class="section-heading">Our ultimate goal for your business:</h3>
-
-<ul>
-  <li><p>Better decision-making</p></li>
-  <li><p>Improved profitability assessment</p></li>
-  <li><p>Optimized resource allocation</p></li>
-  <li><p>Reduced financial risks</p></li>
-  <li><p>Stronger strategic planning</p></li>
-</ul>
-
-<p>
-If you want to understand your numbers better, explore different scenarios with confidence, or plan your next big move, we’re here to help. Our financial models are built to give you clarity, accuracy, and insights you can actually use. Let’s turn your ideas, assumptions, and data into a roadmap you can trust. 
-</p>
-<p><b>Ready to make clearer, smarter financial decisions? Reach out to us.</b></p>
-
-</section>
-
-</main>
-
-
-<footer class="site-footer">
-<p>© 2026 Ronak Dagliya | Chartered Accountants</p>
-<p>Udaipur, Rajasthan</p>
-</footer>
-
-
-<script>
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-list");
-
-toggle.addEventListener("click", () => {
-    nav.classList.toggle("mobile-open");
-});
-
-// dropdown arrow click
-document.querySelectorAll(".expertise-toggle").forEach(arrow => {
-    arrow.addEventListener("click", function(e) {
-
-        if(window.innerWidth <= 768){
-            e.preventDefault();
-            e.stopPropagation();
-
-            const dropdown = this.closest(".dropdown");
-            dropdown.classList.toggle("open");
-        }
-
-    });
-});
-</script>
+  <script src="app.js"></script>
 </body>
 </html>

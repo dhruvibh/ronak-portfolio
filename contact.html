@@ -2,167 +2,242 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <!-- Mobile responsiveness -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Page Title -->
   <title>Contact Ronak Dagliya | Chartered Accountant</title>
-
-  <!-- Meta Description -->
   <meta name="description" content="Learn more about Ronak Dagliya, a Chartered Accountant providing taxation, audit, compliance and financial advisory services for businesses and individuals.">
-
-  <!-- Author -->
   <meta name="author" content="Ronak Dagliya">
-
-  <!-- Search Engine Indexing -->
   <meta name="robots" content="index, follow">
 
-  <!-- Open Graph (social media preview) -->
   <meta property="og:title" content="CA Ronak Dagliya | Chartered Accountant">
-<meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:image" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
 
-<meta property="og:image" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Page Styles -->
-  <link rel="stylesheet" href="contact.css">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<!-- NAVBAR -->
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <a href="index.html" aria-label="CA Ronak Dagliya Home">
+          <img src="logo.png" alt="RD - Partner in Your Growth">
+          <span class="brand-meta">
+            <span class="brand-name">CA Ronak Dagliya</span>
+            <span class="brand-sub">Chartered Accountant</span>
+          </span>
+        </a>
+      </div>
 
-<nav class="navbar">
-  <div class="brand">
-    <a href="index.html"><img src="logo.png" alt="Logo"></a>
-  </div>
-<ul class="nav-list" id="navMenu">
+      <ul class="nav-list" id="navMenu">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a href="expertise.html" class="expertise-link">Expertise</a>
+          <button type="button" class="arrow expertise-toggle" aria-label="Toggle Expertise menu" aria-expanded="false">▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-item active"><a href="contact.html">Contact</a></li>
+        <li class="nav-item nav-cta-item">
+          <a href="contact.html" class="nav-cta">Book Consultation</a>
+        </li>
+      </ul>
 
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </nav>
 
+  <main>
 
-<li class="nav-item"><a href="index.html">Home</a></li>
-<li class="nav-item"><a href="about.html">About</a></li>
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="eyebrow">Direct Consultation</span>
+          <h1>Let&rsquo;s Start a Conversation</h1>
+          <p class="lead">
+            Reach out directly via WhatsApp or Email to discuss business dashboards, financial modelling, FP&amp;A partnering, or outsourced finance.
+          </p>
+        </div>
+      </div>
+    </section>
 
-<li class="nav-item dropdown">
-      <a href="expertise.html" class="expertise-link">
-        Expertise
-      </a>
+    <!-- CONTACT GRID -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
 
-      <span class="arrow expertise-toggle">▾</span>
-<ul class="dropdown-menu">
-<li><a href="BusinessDashboard.html">Business Dashboards</a></li>
-<li><a href="FinancialModelling.html">Financial Modelling</a></li>
-<li><a href="BusinessParterning.html">Business Partnering</a></li>
-<li><a href="BPO.html">Business Process Outsourcing</a></li>
-<li><a href="Project.html">Project Management</a></li>
-</ul>
+          <!-- LEFT INFO CARD -->
+          <aside class="contact-info-card reveal">
+            <div>
+              <h2>Advisory Desk</h2>
+              <p>
+                Partner with a Chartered Accountant &amp; IIM Udaipur MBA with 14+ years of industry leadership to bring clarity to your numbers.
+              </p>
 
-</li>
+              <div class="contact-details">
+                <div class="contact-detail-item">
+                  <div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                  <div class="contact-detail-text">
+                    <span>Email Address</span>
+                    <a href="mailto:ronak.dagliya@gmail.com">ronak.dagliya@gmail.com</a>
+                  </div>
+                </div>
 
-<li class="nav-item active"><a href="contact.html">Contact</a></li>
+                <div class="contact-detail-item">
+                  <div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+                  <div class="contact-detail-text">
+                    <span>WhatsApp Direct</span>
+                    <a href="https://api.whatsapp.com/send?phone=919726462787" target="_blank" rel="noopener">+91 97264 62787</a>
+                  </div>
+                </div>
 
-</ul>
-<div class="menu-toggle" onclick="toggleMenu()">☰</div>
-</nav>
+                <div class="contact-detail-item">
+                  <div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                  <div class="contact-detail-text">
+                    <span>Location</span>
+                    <strong>Udaipur, Rajasthan, India</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            <div class="contact-trust-note">
+              Serving clients across Power, FMCG, Telecom, Refineries, Warehousing, and high-growth SMEs with confidential, tailored advisory.
+            </div>
+          </aside>
 
-<!-- PAGE -->
+          <!-- RIGHT FORM CARD -->
+          <div class="contact-card reveal">
+            <h1>Get in Touch</h1>
+            <p class="contact-sub">Share your details below and choose WhatsApp or Email to send your inquiry directly.</p>
 
-<main class="container">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" placeholder="e.g. Aarav" required>
+                </div>
 
-<section class="contact-section">
+                <div class="form-field">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" placeholder="e.g. Mehta" required>
+                </div>
+              </div>
 
-<div class="contact-card">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" placeholder="name@company.com" required>
+                </div>
 
-<h1>Get in Touch</h1>
+                <div class="form-field">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" placeholder="+91 98XXX XXXXX" required>
+                </div>
+              </div>
 
-<p class="contact-sub">
-Share your details and we will connect with you shortly.
-</p>
+              <div class="form-field">
+                <label for="serviceInterest">Area of Interest</label>
+                <select id="serviceInterest">
+                  <option value="General Advisory Consultation">General Advisory Consultation</option>
+                  <option value="Business Dashboards (Power BI / ERP)">Business Dashboards (Power BI / ERP)</option>
+                  <option value="Financial Modelling">Financial Modelling</option>
+                  <option value="Business Partnering (FP&A / CFO)">Business Partnering (FP&amp;A / CFO)</option>
+                  <option value="Business Process Outsourcing (BPO)">Business Process Outsourcing (BPO)</option>
+                  <option value="Project / Contract Management">Project / Contract Management</option>
+                </select>
+              </div>
 
+              <div class="form-field">
+                <label for="reason">How can we help? *</label>
+                <textarea id="reason" rows="4" placeholder="Briefly describe your business requirement or timeline..." required></textarea>
+              </div>
 
-<form id="contactForm" class="contact-form">
+              <div id="formFeedback" class="form-feedback" role="alert" aria-live="polite"></div>
 
-<div class="form-row">
+              <div class="contact-actions">
+                <button type="button" onclick="sendWhatsApp()" class="contact-btn whatsapp">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  Contact via WhatsApp
+                </button>
 
-<input type="text" id="firstName" placeholder="First Name" required>
+                <button type="button" onclick="sendEmail()" class="contact-btn email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  Contact via Email
+                </button>
+              </div>
+            </form>
+          </div>
 
-<input type="text" id="lastName" placeholder="Last Name" required>
+        </div>
+      </div>
+    </section>
 
-</div>
+  </main>
 
-<input type="email" id="email" placeholder="Email Address" required>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CA Ronak Dagliya</h3>
+          <p>Partner in your business growth. Chartered Accountant &amp; MBA (IIM Udaipur) delivering financial clarity, digital BI transformation, and strategic advisory.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="expertise.html">Expertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:ronak.dagliya@gmail.com">ronak.dagliya@gmail.com</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=919726462787" target="_blank" rel="noopener">WhatsApp: +91 97264 62787</a></li>
+            <li><span>Udaipur, Rajasthan</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ronak Dagliya | Chartered Accountants</p>
+        <p>Udaipur, Rajasthan, India</p>
+      </div>
+    </div>
+  </footer>
 
-<input type="tel" id="phone" placeholder="Phone Number" required>
-
-<textarea id="reason" rows="4" placeholder="Reason for contacting us" required></textarea>
-
-</form>
-
-
-<div class="contact-actions">
-
-<button onclick="sendWhatsApp()" class="contact-btn whatsapp">
-<i class="fa-brands fa-whatsapp"></i>
-Contact via WhatsApp
-</button>
-
-<button type="button" onclick="sendEmail()" class="contact-btn email">
-<i class="fa-solid fa-envelope"></i>
-Contact via Email
-</button>
-
-</div>
-
-</div>
-
-</section>
-
-</main>
-
-
-<footer class="site-footer">
-<p>© 2026 Ronak Dagliya | Chartered Accountants</p>
-<p>Udaipur, Rajasthan</p>
-</footer>
-
-<script>
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-list");
-
-toggle.addEventListener("click", () => {
-    nav.classList.toggle("mobile-open");
-});
-
-// dropdown arrow click
-document.querySelectorAll(".expertise-toggle").forEach(arrow => {
-    arrow.addEventListener("click", function(e) {
-
-        if(window.innerWidth <= 768){
-            e.preventDefault();
-            e.stopPropagation();
-
-            const dropdown = this.closest(".dropdown");
-            dropdown.classList.toggle("open");
-        }
-
-    });
-});
-</script>
-<script src="contact.js"></script>
+  <script src="app.js"></script>
+  <script src="contact.js"></script>
 </body>
 </html>

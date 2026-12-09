@@ -2,192 +2,230 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <!-- Mobile responsiveness -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Page Title -->
   <title>Expertise | CA Ronak Dagliya | Chartered Accountant</title>
-
-  <!-- Meta Description -->
   <meta name="description" content="Explore the professional expertise of Chartered Accountant Ronak Dagliya including taxation, audit, financial advisory, compliance management and strategic business support.">
-
-  <!-- Author -->
   <meta name="author" content="Ronak Dagliya">
-
-  <!-- Search Engine Indexing -->
   <meta name="robots" content="index, follow">
 
-  <!-- Open Graph (social preview) -->
   <meta property="og:title" content="CA Ronak Dagliya | Chartered Accountant">
-<meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:image" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
 
-<meta property="og:image" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Page Styles -->
-  <link rel="stylesheet" href="expertise.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <nav class="navbar">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
       <div class="brand">
-    <a href="index.html"><img src="logo.png" alt="Logo"></a>
-  </div>
-  <ul class="nav-list" id="navMenu">
-    <li class="nav-item"><a href="index.html">Home</a></li>
-    <li class="nav-item">
-      <a href="about.html">About</a>
-    </li>
+        <a href="index.html" aria-label="CA Ronak Dagliya Home">
+          <img src="logo.png" alt="RD - Partner in Your Growth">
+          <span class="brand-meta">
+            <span class="brand-name">CA Ronak Dagliya</span>
+            <span class="brand-sub">Chartered Accountant</span>
+          </span>
+        </a>
+      </div>
 
-    <li class="nav-item dropdown">
-      <a href="expertise.html" class="expertise-link">
-        Expertise
-      </a>
-
-      <span class="arrow expertise-toggle">▾</span>
-
-      
-      <ul class="dropdown-menu">
-        <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
-        <li><a href="FinancialModelling.html">Financial Modelling</a></li>
-        <li><a href="BusinessParterning.html">Business Partnering</a></li>
-        <li><a href="BPO.html">Business Process Outsourcing</a></li>
-        <li><a href="Project.html">Project Management</a></li>
+      <ul class="nav-list" id="navMenu">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item dropdown active">
+          <a href="expertise.html" class="expertise-link">Expertise</a>
+          <button type="button" class="arrow expertise-toggle" aria-label="Toggle Expertise menu" aria-expanded="false">▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+        <li class="nav-item nav-cta-item">
+          <a href="contact.html" class="nav-cta">Book Consultation</a>
+        </li>
       </ul>
-    </li>
 
-    <li class="nav-item">
-      <a href="contact.html">Contact</a>
-    </li>
-  </ul>
-  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-</nav>
-
-
-
-
-<div class="container">
-
-  <div class="services-heading">
-    <h1>Services We Provide</h1>
-  </div>
-
-  <!-- SECTION 1 -->
-  <div class="expertise-block fade">
-    <div class="exp-text">
-      <h2><a href="BusinessDashboard.html">Business Dashboards</a></h2>
-      <p>
-        Empower your decision-making with <b>interactive business dashboards</b> that provide real-time insights into key financial and operational metrics. We design and implement dashboards using tools like <b>Power BI</b>, integrated with ERP systems, to help businesses track performance, identify trends, and make data-driven decisions effortlessly.
-      </p>
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     </div>
+  </nav>
 
-    <div class="exp-image">
-      <img src="businessdashboard.jpg" alt="Dashboard">
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="eyebrow">Our Practice Areas</span>
+          <h1>Services We Provide</h1>
+          <p class="lead">
+            Comprehensive financial advisory, business intelligence, and operational finance solutions built to give leadership clarity and control.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE SHOWCASE -->
+    <section class="expertise-list">
+      <div class="container" style="display: flex; flex-direction: column; gap: 36px;">
+
+        <!-- SECTION 1 -->
+        <article class="expertise-block reveal">
+          <div class="exp-text">
+            <span class="exp-num">01 / DIGITAL TRANSFORMATION</span>
+            <h2><a href="BusinessDashboard.html">Business Dashboards</a></h2>
+            <p>
+              Empower your decision-making with <strong>interactive business dashboards</strong> that provide real-time insights into key financial and operational metrics. We design and implement dashboards using tools like <strong>Power BI</strong>, integrated with ERP systems, to help businesses track performance, identify trends, and make data-driven decisions effortlessly.
+            </p>
+            <a href="BusinessDashboard.html" class="btn btn-primary">Explore Business Dashboards <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+          <div class="exp-image">
+            <img src="businessdashboard.jpg" alt="Interactive Business Dashboards">
+          </div>
+        </article>
+
+        <!-- SECTION 2 -->
+        <article class="expertise-block reverse reveal">
+          <div class="exp-text">
+            <span class="exp-num">02 / FORECASTING &amp; VALUATION</span>
+            <h2><a href="FinancialModelling.html">Financial Modelling</a></h2>
+            <p>
+              Our <strong>financial modelling services</strong> help businesses forecast, plan, and evaluate scenarios with precision. From tender costing and project profitability analysis to long-term strategic planning, we create robust models that support informed decision-making and optimize resource allocation.
+            </p>
+            <a href="FinancialModelling.html" class="btn btn-primary">Explore Financial Modelling <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+          <div class="exp-image">
+            <img src="businessmodelling.jpeg" alt="Financial Modelling and Analytics" loading="lazy">
+          </div>
+        </article>
+
+        <!-- SECTION 3 -->
+        <article class="expertise-block reveal">
+          <div class="exp-text">
+            <span class="exp-num">03 / STRATEGIC FP&amp;A</span>
+            <h2><a href="BusinessParterning.html">Business Partnering</a></h2>
+            <p>
+              We act as a <strong>trusted business partner</strong>, working closely with leadership teams to align financial strategies with organizational goals. <strong>We provide end-to-end financial planning and analysis (FP&amp;A) support</strong>, ensuring clarity in financial performance, cost optimization, and revenue protection. Our approach empowers businesses to make informed decisions and achieve sustainable growth.
+            </p>
+            <a href="BusinessParterning.html" class="btn btn-primary">Explore Business Partnering <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+          <div class="exp-image">
+            <img src="businesspartnering.avif" alt="Strategic Business Partnering" loading="lazy">
+          </div>
+        </article>
+
+        <!-- SECTION 4 -->
+        <article class="expertise-block reverse reveal">
+          <div class="exp-text">
+            <span class="exp-num">04 / MANAGED FINANCE</span>
+            <h2><a href="BPO.html">Business Process Outsourcing</a></h2>
+            <p>
+              We let you focus on growing your business while we take care of your finances. Our <strong>business process outsourcing solutions</strong> are designed to streamline operations and enhance efficiency. We manage critical finance functions such as accounts receivable, accounts payable, treasury, and compliance, ensuring <strong>accuracy, transparency, and cost-effectiveness</strong>.
+            </p>
+            <a href="BPO.html" class="btn btn-primary">Explore Outsourcing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+          <div class="exp-image">
+            <img src="businessprocessoutsourcing.webp" alt="Business Process Outsourcing" loading="lazy">
+          </div>
+        </article>
+
+        <!-- SECTION 5 -->
+        <article class="expertise-block reveal">
+          <div class="exp-text">
+            <span class="exp-num">05 / IRR &amp; COST CONTROL</span>
+            <h2><a href="Project.html">Project / Contract Management</a></h2>
+            <p>
+              <strong>What is the IRR of your project, and how far is it from the budget?</strong> Don&rsquo;t let your project team relax while your profitability suffers. <strong>Our project and contract management services</strong> ensure complete financial control and transparency throughout the project lifecycle &mdash; covering cash flow analysis, cost monitoring, and profitability tracking.
+            </p>
+            <a href="Project.html" class="btn btn-primary">Explore Project Management <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+          <div class="exp-image">
+            <img src="projectmanagement.jpg" alt="Project and Contract Management" loading="lazy">
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-copy">
+            <h2>Need Tailored Financial Guidance?</h2>
+            <p>Combine any of our advisory services into a dedicated engagement matched to your business stage and industry.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-gold">Book Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CA Ronak Dagliya</h3>
+          <p>Partner in your business growth. Chartered Accountant &amp; MBA (IIM Udaipur) delivering financial clarity, digital BI transformation, and strategic advisory.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="expertise.html">Expertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:ronak.dagliya@gmail.com">ronak.dagliya@gmail.com</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=919726462787" target="_blank" rel="noopener">WhatsApp: +91 97264 62787</a></li>
+            <li><span>Udaipur, Rajasthan</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ronak Dagliya | Chartered Accountants</p>
+        <p>Udaipur, Rajasthan, India</p>
+      </div>
     </div>
-  </div>
+  </footer>
 
-  <!-- SECTION 2 -->
-  <div class="expertise-block reverse fade">
-    <div class="exp-image">
-      <img src="businessmodelling.jpeg" alt="Analytics">
-    </div>
-
-    <div class="exp-text">
-      <h2><a href="FinancialModelling.html">Financial Modelling</a></h2>
-      <p>
-        Our <b>financial modelling services</b> help businesses forecast, plan, and evaluate scenarios with precision. From tender costing and project profitability analysis to long-term strategic planning, we create robust models that support informed decision-making and optimize resource allocation.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION 3 -->
-  <div class="expertise-block fade">
-    <div class="exp-text">
-      <h2><a href="BusinessParterning.html">Business Partnering</a></h2>
-      <p>
-        We act as a <b>trusted business partner</b>, working closely with leadership teams to align financial strategies with organizational goals. <b>We provide end-to-end financial planning and analysis (FP&A) support</b>, ensuring clarity in financial performance, cost optimization, and revenue protection. Our approach empowers businesses to make informed decisions and achieve sustainable growth.
-      </p>
-    </div>
-
-    <div class="exp-image">
-      <img src="businesspartnering.avif" alt="Business Support">
-    </div>
-  </div>
-
-  <!-- SECTION 4 -->
-  <div class="expertise-block reverse fade">
-    <div class="exp-image">
-      <img src="businessprocessoutsourcing.webp" alt="Outsourcing">
-    </div>
-
-    <div class="exp-text">
-      <h2><a href="BPO.html">Business Process Outsourcing</a></h2>
-      <p>
-        We let you focus on growing your business while we take care of your finances. Our <b>business process outsourcing solutions</b> are designed to streamline operations and enhance efficiency. We manage critical finance functions such as accounts receivable, accounts payable, treasury, and compliance, ensuring <b>accuracy, transparency, and cost-effectiveness</b>. By outsourcing these processes to us, you gain more time and resources to concentrate on your core business activities while we deliver reliable financial management.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION 5 -->
-  <div class="expertise-block fade">
-    <div class="exp-text">
-      <h2><a href="Project.html">Project / Contract Management</a></h2>
-      <p>
-        <b>What is the IRR of your project, and how far is it from the budget?</b> Don’t let your project team relax while your profitability suffers. <b>Our project and contract management services</b> ensure complete financial control and transparency throughout the project lifecycle.
-Our project and contract management services cover financial planning, cash flow analysis, and profitability tracking for complex projects. We help businesses set up processes, monitor costs, and ensure timely execution, reducing risks and maximizing returns.
-
-      </p>
-    </div>
-
-    <div class="exp-image">
-      <img src="projectmanagement.jpg" alt="Projects">
-    </div>
-  </div>
-
-</div>
-
-
-    
-<footer class="site-footer">
-  <p>© 2026 Ronak Dagliya | Chartered Accountants</p>
-  <p>Udaipur, Rajasthan</p>
-</footer>
-
-
-<script>
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-list");
-
-toggle.addEventListener("click", () => {
-    nav.classList.toggle("mobile-open");
-});
-
-// dropdown arrow click
-document.querySelectorAll(".expertise-toggle").forEach(arrow => {
-    arrow.addEventListener("click", function(e) {
-
-        if(window.innerWidth <= 768){
-            e.preventDefault();
-            e.stopPropagation();
-
-            const dropdown = this.closest(".dropdown");
-            dropdown.classList.toggle("open");
-        }
-
-    });
-});
-</script>
+  <script src="app.js"></script>
 </body>
 </html>

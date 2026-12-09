@@ -647,6 +647,8 @@ display:none;
 max-width: 150vw;
 word-wrap: break-word;
 }
+
+
 .service-content p{
   word-wrap:break-word;
   overflow-wrap:break-word;

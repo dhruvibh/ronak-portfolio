@@ -2,176 +2,224 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <!-- Mobile responsiveness -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Page Title -->
   <title>Business Partnering | CA Ronak Dagliya</title>
-
-  <!-- Meta Description -->
   <meta name="description" content="Strategic business partnering services by Chartered Accountant Ronak Dagliya helping businesses improve financial planning, decision making and long-term growth.">
-
-  <!-- Author -->
   <meta name="author" content="Ronak Dagliya">
-
-  <!-- Search Engine Indexing -->
   <meta name="robots" content="index, follow">
 
-  <!-- Open Graph (social preview) -->
   <meta property="og:title" content="CA Ronak Dagliya | Chartered Accountant">
-<meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:description" content="Professional expertise in taxation, audit, compliance and financial advisory services.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caronakdagliya.com/">
+  <meta property="og:image" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
 
-<meta property="og:image" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:secure_url" content="https://caronakdagliya.com/logo.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://caronakdagliya.com/logo.png">
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Page Styles -->
-  <link rel="stylesheet" href="BusinessDashboard.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="brand">
-    <a href="index.html"><img src="logo.png" alt="Logo"></a>
-  </div>
-<ul class="nav-list" id="navMenu">
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <a href="index.html" aria-label="CA Ronak Dagliya Home">
+          <img src="logo.png" alt="RD - Partner in Your Growth">
+          <span class="brand-meta">
+            <span class="brand-name">CA Ronak Dagliya</span>
+            <span class="brand-sub">Chartered Accountant</span>
+          </span>
+        </a>
+      </div>
 
+      <ul class="nav-list" id="navMenu">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item dropdown active">
+          <a href="expertise.html" class="expertise-link">Expertise</a>
+          <button type="button" class="arrow expertise-toggle" aria-label="Toggle Expertise menu" aria-expanded="false">▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li class="active"><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+        <li class="nav-item nav-cta-item">
+          <a href="contact.html" class="nav-cta">Book Consultation</a>
+        </li>
+      </ul>
 
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </nav>
 
-<li class="nav-item"><a href="index.html">Home</a></li>
-<li class="nav-item"><a href="about.html">About</a></li>
+  <main>
 
-<li class="nav-item dropdown">
-<a href="expertise.html" class="expertise-link">
-        Expertise
-      </a>
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="expertise.html">Expertise</a>
+          <span class="sep">/</span>
+          <span class="current">Business Partnering</span>
+        </nav>
+        <div class="page-hero-inner">
+          <span class="eyebrow">Practice Area 03</span>
+          <h1>Business Partnering</h1>
+          <p class="service-hero-sub">Your growth, our expertise &mdash; dedicated CFO-level financial partnership for leadership.</p>
+        </div>
+      </div>
+    </section>
 
-      <span class="arrow expertise-toggle">▾</span>
+    <!-- CONTENT -->
+    <section class="service-body">
+      <div class="container">
 
+        <div class="service-intro reveal">
+          <p>
+            As a business owner, you often find yourself acting as <strong>Chief Executive Officer (CEO), Chief Financial Officer (CFO), Chief People Officer (CPO), and Chief Administrative Officer (CAO)</strong>. While this shows your versatility, it comes at a cost: <strong>lost opportunities for growth and strategic focus</strong>.
+          </p>
+          <p>
+            <strong>Let the experts handle the financial part</strong>. We bring clarity to your numbers, identify areas for improvement, and ensure your resources are optimized &mdash; allowing you to concentrate on what truly matters: <strong>growing your business</strong>.
+          </p>
+        </div>
 
-<ul class="dropdown-menu">
-<li><a href="BusinessDashboard.html">Business Dashboards</a></li>
-<li><a href="FinancialModelling.html">Financial Modelling</a></li>
-<li class="active"><a href="BusinessParterning.html">Business Partnering</a></li>
-<li><a href="BPO.html">Business Process Outsourcing</a></li>
-<li><a href="Project.html">Project Management</a></li>
-</ul>
+        <h2 class="section-heading reveal">As a trusted business partner</h2>
+        <p class="service-intro" style="margin-bottom: 12px;">
+          We go beyond traditional accounting. Our role is to <strong>partner with you strategically</strong>, offering:
+        </p>
 
-</li>
+        <div class="kpi-grid">
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="partnering1.jpg" alt="End-to-End Financial Planning &amp; Analysis">
+              <h3 class="kpi-item-title">End-to-End FP&amp;A</h3>
+            </div>
+            <p class="kpi-item-desc">Complete Financial Planning &amp; Analysis from annual budgeting and rolling forecasts to variance and performance tracking.</p>
+          </div>
 
-<li class="nav-item"><a href="contact.html">Contact</a></li>
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="partnering2.jpg" alt="Cost Optimization &amp; Revenue Protection">
+              <h3 class="kpi-item-title">Cost Optimization &amp; Revenue Protection</h3>
+            </div>
+            <p class="kpi-item-desc">Tighten operational controls, eliminate revenue leakage, and drive maximum efficiency across cost centers.</p>
+          </div>
 
-</ul>
-<div class="menu-toggle">☰</div>
-</nav>
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="partnering3.png" alt="Actionable Insights" loading="lazy">
+              <h3 class="kpi-item-title">Actionable Insights</h3>
+            </div>
+            <p class="kpi-item-desc">Translate complex financial statements into clear executive recommendations that drive profitable growth.</p>
+          </div>
 
-<!-- MAIN -->
-<main class="container">
+          <div class="kpi-item reveal">
+            <div class="kpi-item-top">
+              <img src="partnering4.jpg" alt="Scalable Solutions" loading="lazy">
+              <h3 class="kpi-item-title">Scalable Solutions</h3>
+            </div>
+            <p class="kpi-item-desc">Whether you&rsquo;re a fast-growing startup or an established enterprise, our advisory framework adapts to your needs.</p>
+          </div>
+        </div>
 
-<section class="service-hero">
+        <div class="outcomes-box reveal">
+          <p class="service-closing" style="margin-top: 0; margin-bottom: 14px;">
+            We act as an extension of your leadership team, providing actionable insights and financial expertise that drive profitability and sustainable scale.
+          </p>
+          <p class="service-closing" style="margin-top: 0;">
+            Our goal is simple: <strong>to give you peace of mind and financial confidence while you lead your business to success</strong>.
+          </p>
+        </div>
 
-<h1>Business Partnering</h1>
-<h2>Your growth, our expertise</h2>
+        <!-- RELATED SERVICES -->
+        <div class="related-services reveal">
+          <h3>Explore Other Practice Areas</h3>
+          <div class="related-pills">
+            <a href="BusinessDashboard.html" class="related-pill">Business Dashboards <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="FinancialModelling.html" class="related-pill">Financial Modelling <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="BPO.html" class="related-pill">Business Process Outsourcing <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="Project.html" class="related-pill">Project Management <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
 
-</section>
+      </div>
+    </section>
 
+    <!-- CTA BANNER -->
+    <section class="cta-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-copy">
+            <h2>Focus on Scaling. Leave the Finance Strategy to Us.</h2>
+            <p>Let&rsquo;s discuss how dedicated business partnering can unlock clarity and margin growth for your company.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-gold">Book Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="service-content">
+  </main>
 
-<p>
-As a business owner, you often find yourself acting as <b>Chief Executive Officer (CEO), Chief Financial Officer (CFO), Chief People Officer (CPO), and Chief Administrative Officer (CAO)</b>. While this shows your versatility, it comes at a cost: <b>lost opportunities for growth and strategic focus</b>.
-</p>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CA Ronak Dagliya</h3>
+          <p>Partner in your business growth. Chartered Accountant &amp; MBA (IIM Udaipur) delivering financial clarity, digital BI transformation, and strategic advisory.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="expertise.html">Expertise</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="BusinessDashboard.html">Business Dashboards</a></li>
+            <li><a href="FinancialModelling.html">Financial Modelling</a></li>
+            <li><a href="BusinessParterning.html">Business Partnering</a></li>
+            <li><a href="BPO.html">Business Process Outsourcing</a></li>
+            <li><a href="Project.html">Project Management</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:ronak.dagliya@gmail.com">ronak.dagliya@gmail.com</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=919726462787" target="_blank" rel="noopener">WhatsApp: +91 97264 62787</a></li>
+            <li><span>Udaipur, Rajasthan</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ronak Dagliya | Chartered Accountants</p>
+        <p>Udaipur, Rajasthan, India</p>
+      </div>
+    </div>
+  </footer>
 
-<p>
-  <b>Let the experts handle the financial part</b>. We bring clarity to your numbers, identify areas for improvement, and ensure your resources are optimized. This allows you to concentrate on what truly matters – <b>growing your business</b>.
-</p>
-
-
-
-<h3 class="section-heading">As a trusted business partner</h3>
-
-<p>We go beyond traditional accounting. Our role is to <b>partner with you strategically</b>, offering:</p>
-
-
-
-<div class="kpi-grid">
-
-<div class="kpi-item" data-tooltip="From budgeting and forecasting to performance tracking.">
-<img src="partnering1.jpg">
-<span>End-to-End Financial Planning & Analysis (FP&A) </span>
-</div>
-
-<div class="kpi-item" data-tooltip="Ensuring no leakage and maximum efficiency.">
-<img src="partnering2.jpg">
-<span>Cost Optimization & Revenue Protection  </span>
-</div>
-
-<div class="kpi-item" data-tooltip="Turning data into decisions that drive growth.">
-<img src="partnering3.png">
-<span>Actionable Insights</span>
-</div>
-
-<div class="kpi-item" data-tooltip="Whether you’re a startup or an established enterprise, we adapt to your needs.">
-<img src="partnering4.jpg">
-<span>Scalable Solutions</span>
-</div>
-
-
-
-</div>
-
-
-
-<p>
-We act as an extension of your leadership team, providing actionable insights and financial expertise that drive profitability and growth.
-</p>
-<p>Our goal is simple: <b>to give you peace of mind and financial confidence while you lead your business to success</b>.</p>
-
-</section>
-
-</main>
-
-
-<footer class="site-footer">
-<p>© 2026 Ronak Dagliya | Chartered Accountants</p>
-<p>Udaipur, Rajasthan</p>
-</footer>
-
-<script>
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-list");
-
-toggle.addEventListener("click", () => {
-    nav.classList.toggle("mobile-open");
-});
-
-// dropdown arrow click
-document.querySelectorAll(".expertise-toggle").forEach(arrow => {
-    arrow.addEventListener("click", function(e) {
-
-        if(window.innerWidth <= 768){
-            e.preventDefault();
-            e.stopPropagation();
-
-            const dropdown = this.closest(".dropdown");
-            dropdown.classList.toggle("open");
-        }
-
-    });
-});
-</script>
-
+  <script src="app.js"></script>
 </body>
 </html>
